@@ -3086,7 +3086,7 @@ body.modal-open .floating-actions-hub {
 
 .training-programmes-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   gap: 28px;
   margin-top: 20px;
 }
@@ -3109,3 +3109,24 @@ body.modal-open .floating-actions-hub {
 }
 
 
+
+/* Responsive 3x2 / 2x3 / 1x6 Pathways Grid (No Orphan Card on Laptop/Desktop) */
+.pathways-grid-6 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .pathways-grid-6 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 680px) {
+  .pathways-grid-6 {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
